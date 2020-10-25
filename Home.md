@@ -1,5 +1,10 @@
 # Welcome to the ActivityTrackingGame wiki!
 
+## Tutorials
+* https://www.youtube.com/watch?v=NsAUEyA2TRo&t=303s&ab_channel=xzippyzachx
+* https://www.youtube.com/watch?v=B4vNWUTQues&t=234s&ab_channel=DapperDino
+* https://www.youtube.com/playlist?list=PL86WBCjNmqh4bDQycScKKlP0ETkjo39gG
+
 ## Useful links
 * http://johnrooksby.org/papers/CHI2015_Rooksby_PassTheBall.pdf
 * https://eurofitfp7.eu/
